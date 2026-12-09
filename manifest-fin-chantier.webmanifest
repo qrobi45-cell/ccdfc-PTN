@@ -1,0 +1,16 @@
+{
+  "id": "/fin-chantier-pole-nord/",
+  "name": "CAVT - Pôle Nord - Constat de fin de chantier",
+  "short_name": "CAVT Pôle Nord",
+  "description": "Constat contradictoire de fin de chantier du Pôle Nord avant réfection définitive.",
+  "lang": "fr-FR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {"src":"cavt-app-icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"cavt-app-icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
